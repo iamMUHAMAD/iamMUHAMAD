@@ -26,7 +26,7 @@
 ```bash
 $ cat /etc/muhamad.conf
 
-  Name        : Muhamad Sadiq
+  Name        : Muhamad
   Handle      : MDevX404
   Location    : Sulaymaniyah, Kurdistan Region, Iraq
   University  : Salahaddin University
